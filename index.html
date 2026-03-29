@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神祕星曜占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <section id="home-screen" class="screen active">
+            <div class="header">
+                <h1>✨ 神祕星曜占卜 ✨</h1>
+                <p>傾聽星辰的低語，揭開今日的命運面紗。</p>
+            </div>
+            <div class="interactive-area">
+                <div class="magic-circle">🔮</div>
+                <button id="draw-btn" class="primary-btn">抽取今日運勢</button>
+            </div>
+        </section>
+
+        <section id="loading-screen" class="screen hidden">
+            <div class="crystal-ball">
+                <div class="glow"></div>
+                <div class="sparkles">✨</div>
+            </div>
+            <p>正在解讀星象軌跡...</p>
+        </section>
+
+        <section id="result-screen" class="screen hidden">
+            <h2 id="result-title" class="fortune-title">大吉・巨龍騰飛</h2>
+
+            <div class="result-cards">
+                <div class="card">
+                    <h3>💼 工作 / 專案</h3>
+                    <p id="desc-work">內容</p>
+                </div>
+                <div class="card">
+                    <h3>📚 學業 / 技能</h3>
+                    <p id="desc-study">內容</p>
+                </div>
+                <div class="card">
+                    <h3>❤️ 愛情 / 人際</h3>
+                    <p id="desc-love">內容</p>
+                </div>
+                <div class="card">
+                    <h3>💰 金錢 / 財富</h3>
+                    <p id="desc-money">內容</p>
+                </div>
+            </div>
+
+            <div class="closing-remark">
+                <p id="result-closing">結語</p>
+            </div>
+
+            <button id="retry-btn" class="secondary-btn">🔄 再占卜一次</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
